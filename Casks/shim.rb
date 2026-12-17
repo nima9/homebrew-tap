@@ -1,9 +1,9 @@
 cask "shim" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2.0.0"
-  sha256 arm:   "36b8a13e9b1cb1c3163f1bf2c6d2427ab38b69bb38f94e1b2f280e75cc35b3a1",
-         intel: "50b6c280d4f26c84b56073c670cc0d8603a911589277b3a1afeb05fe5c5c6f1e"
+  version "2.1.0"
+  sha256 arm:   "3d3106bbb4b544dd1418a514b89e9fb625c5340afb12813a3e5802ab8b1e472f",
+         intel: "8fa26f5ae102c9aab15b2db072eb2ddca569f0a4b45877f83308834c36b98fb1"
 
   url "https://downloads.useshim.app/updates/#{version}/shim-#{arch}.zip"
   name "Shim"
